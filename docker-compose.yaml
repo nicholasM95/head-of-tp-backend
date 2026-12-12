@@ -2,7 +2,7 @@ services:
   postgres:
     container_name: headoftp
     hostname: postgres
-    image: postgres:18.4-alpine@sha256:9a8afca54e7861fd90fab5fdf4c42477a6b1cb7d293595148e674e0a3181de15
+    image: postgres:19.0-alpine@sha256:5ff02674c0b20dbb699e58729e56619dec69c9f3f691f303b629c0326f552c89
     environment:
       POSTGRES_PASSWORD: headoftp
       POSTGRES_DB: headoftp
